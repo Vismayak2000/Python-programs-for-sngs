@@ -355,3 +355,5 @@ class fruits:
     y="tasty"
 orange=fruits()
 print(orange.y)
+
+print("changed")
